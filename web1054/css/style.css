@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css");
+:root{
+    --color1: #FABC3F;
+    --color2: #E85C0D;
+    --color3: #C7253E;
+    --color4: #821131;
+    --color-blanco: #FFFFFF;
+    --color-negro: #000000;
+    --color-gris-claro: #CCCCCC;
+    --color-gris-oscuro: #333333;
+}
+
+body{
+    font-family: Urbanist;
+}
+h1{
+    font-size: 64px;
+    font-weight: 200;
+    letter-spacing: -3px;
+}
+h2{
+    font-size: 36px;
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+h3{
+    font-size: 24px;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+#nosotros{
+    background-color: var(--color4);
+    color: var(--color-blanco);
+}
+#misionvision{
+    background-color: var(--color1);
+    color: var(--color-negro);
+}
+#oficinas{
+    background-color: var(--color-gris-claro);
+    color: var(--color-negro);
+}
+#main-footer{
+    background-color: var(--color-gris-oscuro);
+    color: var(--color-gris-claro);
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+.padded{
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+.carousel h5{
+    font-size: 3rem;
+}
+.carousel-indicators [data-bs-target] {
+    height: 30px;
+    border-radius: 50%;
+}
+.page-header{
+    background-color: #C7253E;
+    color: var(--color-blanco);
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+#producto-detalle-nombre {
+    background-color: #C7253E;
+    color: var(--color-blanco);
+    padding-top: 25px;
+    padding-bottom: 25px;
+    padding-left: 80px;
+    font-size: 36px;
+    font-weight: 900;
+    
+}
+.precio-anterior{
+    font-size: 0.9em;
+    text-decoration: line-through;
+    margin-left: 10px;
+    color: var(--color3);
+}
+.icono-vista-rapida{
+    cursor: pointer;
+    position: absolute;
+    background-color: rgba(0,0,0,0.3);
+    padding: 11px 15px;
+    color: var(--color-blanco);
+    border-radius: 50%;
+    right: -50px;
+    top: 100px;
+    transition: all ease-in-out .5s;
+    opacity: 0;
+}
+.icono-vista-rapida:hover{
+    color: var(--color2);
+}
+.icono-carrito{
+    cursor: pointer;
+}
+.icono-carrito:hover{
+    color: #C7253E;
+
+}
+.icono-seleccion{
+    cursor: pointer;
+}
+.icono-seleccion:hover{
+    color: #25b408;
+}
+
+.icono-eliminar{
+    cursor: pointer;
+}
+.icono-eliminar:hover{
+    color: #C7253E;
+
+}
+.card:hover .icono-vista-rapida{
+    right: 10px;
+    opacity: 1;
+}
+.precio-rebajado{
+    background-color: var(--color4);
+    color: var(--color-blanco);
+    position: absolute;
+    top: 0;
+    padding: 5px 10px;
+}
+
+.stacked .col{
+    width: 100%;
+}
+.stacked .card{
+    flex-direction: row;
+}
+.stacked .card *{
+    text-align: left!important;
+}
+.stacked img{
+    max-width: 20%;
+}
+#cards-productos .card{
+    overflow: hidden;
+}
+#cards-productos .card-img-top{
+    transition: all ease-in-out .5s;
+    cursor: pointer;
+}
+#cards-productos .card-img-top:hover{
+    transform: scale(1.1);
+}
+h4{
+  font-weight: bolder;
+}
+
+#map{
+    height: 300px;
+}
+.nav-link.active{
+    box-shadow: 0 -3px var(--color4);
+}
+#menu-main li:first-child{
+    display: none;
+}
+
+#tbody-directores tr i{
+    display: none;
+}
+#tbody-directores tr:hover i{
+    display: inline;
+}
+#tbody-directores i:hover {
+    cursor: pointer;
+    color: #C7253E;
+}
+
+#tbody-directores tr td:first-child{
+    width: 80px;
+}
+
+#tbody-directores tr td:nth-child(2){
+    width: 200px;
+}
+
+@media (min-width: 1600px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1500px;
+    }
+}

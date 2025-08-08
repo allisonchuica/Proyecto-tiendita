@@ -1,0 +1,38 @@
+<header-component titulo="Carrito de compras"></header-component>
+<section class="padded">
+    <div class="container">
+        <div class="row">
+            <div class="col-10">
+                <table class="table">
+                    <thead>
+                        <th>Código</th>
+                        <th>Producto</th>
+                        <th class="text-end">Precio</th>
+                        <th class="text-end">Cantidad</th>
+                        <th class="text-end">Subtotal</th>
+                        <th></th>
+                    </thead>
+                    <tbody id="tbody-carrito">
+
+                    </tbody>
+                </table>
+                <div class="mb-3">
+                <button class="btn btn-danger" id="btnVaciarCarrito"> Vaciar Carrito</button>
+                <div class="alert alert-warning" role="alert" id="alerta-carrito">
+                    El carrito de compras está vacío
+                </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class= "card-title">Resumen de compra</h5>
+                        <p class="card-text">Subtotal: S/  <span id="subtotal">0</span></p>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>

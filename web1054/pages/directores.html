@@ -1,0 +1,126 @@
+<header-component titulo="Directores"></header-component>
+<section class="padded">
+    <div class="container">
+        <div class="mb-3">
+            <button class="btn btn-primary"data-bs-toggle="modal" data-bs-target="#insert-modal">Nuevo Director</button>
+        </div>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th class="text-center">Código</th>
+                    <th>Nombres</th>
+                    <th>Películas</th>
+                    <th></th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody id="tbody-directores">
+                
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- Modal -->
+<div class="modal fade" id="insert-modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title fs-5" id="exampleModalLabel">Nuevo director</h3>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form id="form-insert">
+            <div class="modal-body">
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombres</label>
+                <input type="text" class="form-control" id="director-nombres" 
+                required minlength="3"
+                placeholder="Nombre completo">
+            </div>
+            <div class="mb-3">
+                <label for="pelicula" class="form-label">Películas</label>
+                <input type="text" class="form-control" id="director-peliculas" 
+                required minlength="1"
+                placeholder="Películas dirigidas">
+            </div>
+            </div>
+            <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="submit" class="btn btn-primary">Guardar</button>
+        </div>
+    </form>
+        </div>
+    </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="update-modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title fs-5" id="exampleModalLabel">Actualizar director</h3>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form id="form-update">
+            <div class="modal-body">
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Código</label>
+                    <input type="text" class="form-control" id="actualizar-iddirector" readonly>
+                </div>    
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombres</label>
+                <input type="text" class="form-control" id="actualizar-nombres" 
+                required minlength="3"
+                placeholder="Nombre completo">
+            </div>
+            <div class="mb-3">
+                <label for="pelicula" class="form-label">Películas</label>
+                <input type="text" class="form-control" id="actualizar-peliculas" 
+                required minlength="1"
+                placeholder="Películas dirigidas">
+            </div>
+            </div>
+            <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="submit" class="btn btn-primary">Actualizar</button>
+        </div>
+    </form>
+        </div>
+    </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="delete-modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title fs-5" id="exampleModalLabel">¿Está seguro que desea eliminar?</h3>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form id="form-delete">
+            <div class="modal-body">
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Código</label>
+                    <input type="text" class="form-control" id="eliminar-iddirector" readonly>
+                </div>    
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombres</label>
+                <input type="text" class="form-control" id="eliminar-nombres" 
+                required minlength="3"
+                placeholder="Nombre completo">
+            </div>
+            <div class="mb-3">
+                <label for="pelicula" class="form-label">Películas</label>
+                <input type="text" class="form-control" id="eliminar-peliculas" 
+                required minlength="1"
+                placeholder="Películas dirigidas">
+            </div>
+            </div>
+            <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="submit" class="btn btn-primary">Eliminar</button>
+        </div>
+    </form>
+        </div>
+    </div>
+</div>
